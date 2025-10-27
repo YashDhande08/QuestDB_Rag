@@ -46,10 +46,6 @@ python ingest.py
 python demo.py
 ```
 
-## Notes
 
-- Embeddings: cosine similarity, normalized vectors.
-- Quantization: Optional 4-bit via `bitsandbytes` (disabled by default, and often unavailable on Windows). Use Linux for best experience.
-- Only use retrieved documentation to answer; the prompt instructs the LLM to avoid guessing.
 
 
